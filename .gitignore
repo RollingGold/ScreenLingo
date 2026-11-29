@@ -1,0 +1,8 @@
+/build/
+/Android/build-*/
+*.apk
+*.idsig
+*.exe
+*.p12
+*.jks
+*.keystore

@@ -1,0 +1,14 @@
+# ScreenLingo v0.1.0-alpha1
+
+First alpha of ScreenLingo, a live screen translator for Windows 11 x64 and Android 8 or later.
+
+Download **ScreenLingo-v0.1.0-alpha1.zip** and extract it. The same ZIP contains **Windows/ScreenLingo.exe**, **Android/ScreenLingo.apk**, the setup guide, source and a multilingual test page.
+
+- Local Tesseract OCR reads multiple enabled source languages in Auto-detect mode.
+- Translated captions appear over the original text.
+- Windows supports choosing a display or selecting a specific area.
+- Android supports a MyMemory fallback when Google web translation asks for verification.
+
+The first run downloads OCR models. Translation needs an internet connection. The Android APK is development-signed for sideloading. The portable Windows app is unsigned.
+
+Windows capture and overlay checks passed. Android signature, language identification and mocked translation-provider checks passed. Live provider calls, Windows OCR model setup and on-phone capture still need an end-to-end test on the target devices.

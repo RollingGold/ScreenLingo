@@ -1,0 +1,9 @@
+<resources>
+    <style name="ScreenLingo" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#161119</item>
+        <item name="android:colorAccent">#F9A0D7</item>
+        <item name="android:statusBarColor">#161119</item>
+        <item name="android:navigationBarColor">#161119</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
